@@ -21,3 +21,49 @@ Memory hook: Container = running application
 Nemonic line - 
 A single Docker image can be used to create multiple containers, 
 but each container is based on only one image.
+
+Docle4r Volume - 
+a docker volume is persistance data storage mechanishm that allows data
+to shared between the docker container and the host machine 
+
+Docker Network - 
+A Docker network is a system that allows Docker containers to communicate 
+with each other and with the outside world.
+Network = connection between containers
+
+🖥️ Docker Client
+
+👉 The Docker client is the interface where users run commands to interact with Docker.
+
+Example: docker build, docker run
+It sends requests to the Docker Host
+
+Memory hook: Client = where you type commands
+
+⚙️ Docker Host (Docker Daemon)
+
+👉 The Docker host runs the Docker daemon, which builds, runs, and manages containers and images.
+
+Does the actual work
+Handles containers, images, networks
+
+Memory hook: Host = where the work happens
+
+📦 Docker Registry (Docker Hub)
+
+👉 A Docker registry is a storage system for Docker images.
+
+You can pull images (download)
+You can push images (upload)
+
+Example: Docker Hub
+
+Memory hook: Registry = image storage
+
+🔄 Simple Flow (very important)
+You type command → Docker Client
+Client sends request → Docker Host
+Host pulls/pushes image → Docker Registry
+🔥 One-line summary
+
+👉 Client sends commands → Host executes → Registry stores images
