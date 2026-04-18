@@ -1,0 +1,23 @@
+Docker is a containerization platform that allows developers to build, package,
+and run applications in isolated environments called containers.
+
+Docker Images - 
+its a - 
+1. lightweight 
+2. stand alone 
+3. executable package 
+that contains everything that is required to run a software 
+think of it as a recipie for a system 
+
+A Docker image is a pre-built, read-only package that contains 
+an application and everything needed to run it.
+Memory hook: Image = ready-to-use blueprint
+
+Dockewr containers - 
+A Docker container is a running instance of a Docker image that 
+executes the application in an isolated environment.
+Memory hook: Container = running application
+
+Nemonic line - 
+A single Docker image can be used to create multiple containers, 
+but each container is based on only one image.
